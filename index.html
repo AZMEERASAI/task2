@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap Remix — Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">RemixUI</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero / Carousel -->
+    <header class="bg-light py-5">
+      <div class="container">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner rounded-3 shadow-sm">
+            <div class="carousel-item active">
+              <div class="p-5 text-center bg-primary text-white">
+                <h1 class="display-5">Design with Bootstrap 5</h1>
+                <p class="lead">Remix components from official examples into polished pages.</p>
+                <a class="btn btn-light btn-lg" href="about.html">Explore</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="p-5 text-center bg-secondary text-white">
+                <h1 class="display-5">Responsive by default</h1>
+                <p class="lead">Layouts that adapt cleanly from mobile to desktop.</p>
+                <a class="btn btn-light btn-lg" href="contact.html">Contact Us</a>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Features -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Components</h5>
+                <p class="card-text">Use navbars, cards, forms and utilities to build consistent layouts.</p>
+                <a href="about.html" class="stretched-link">Learn more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Responsive</h5>
+                <p class="card-text">Grid and utility classes make responsive design straightforward.</p>
+                <a href="#" class="stretched-link">See examples</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Customizable</h5>
+                <p class="card-text">Mix utilities and custom CSS for a unique look while staying consistent.</p>
+                <a href="#" class="stretched-link">Get started</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center small">
+        <div>© 2026 RemixUI • Built with Bootstrap 5</div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

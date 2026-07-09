@@ -1,28 +1,41 @@
-# Bootstrap Remix — Internship Task
+# Internship Task 2 — Templating + Gulp Build
 
-This project is a minimal Bootstrap 5 remix demonstrating clean, responsive pages built from Bootstrap components.
+This project recreates the Task 1 deliverable using:
+- Templating Engine: **Nunjucks**
+- Bundler / Task Runner: **Gulp**
 
-Files created:
-- [index.html](index.html)
-- [about.html](about.html)
-- [contact.html](contact.html)
-- `assets/css/styles.css`
+## Project structure
+- `src/templates/` — Nunjucks templates
+- `src/assets/` — CSS and JS source files
+- `dist/` — compiled HTML output
 
-How to run locally
-1. Open the workspace folder in VS Code.
-2. Open `index.html` in your browser (double-click or use Live Server).
+> All editable source files live under `src/`; root-level HTML files have been removed and only the generated output is kept in `dist/`.
 
-Contact form
-- The contact form currently simulates a submission client-side and shows a success message. To enable real submissions:
-  - Use Formspree, Netlify Forms, or a server endpoint and update the form `action`.
+## Installation
+1. Open the project folder in VS Code.
+2. Run:
 
-Reflection (fill this in before submission)
-- Steps taken: Describe how you explored Bootstrap docs, selected components, and composed pages.
-- External help: Document any use of AI or copied snippets.
-- Challenges & solutions: Briefly note issues and fixes.
-- Time spent: XX hours/days.
+```bash
+npm install
+```
 
-Deployment
-- Create a new GitHub repository and push these files.
-- For GitHub Pages: enable Pages on the repository root (branch `main` / folder `/`).
-- For Netlify: drag-and-drop the folder or connect the repo and publish.
+## Build
+To compile the templates and copy assets into `dist/`:
+
+```bash
+npm run build
+```
+
+## Development
+To rebuild automatically when source files change:
+
+```bash
+npm run watch
+```
+
+## Preview
+Open `dist/index.html` in a browser to view the final site.
+
+## Notes
+- The rendered output is visually identical to the original Task 1 pages.
+- The contact form is handled with a small client-side script in `src/assets/js/contact.js`.

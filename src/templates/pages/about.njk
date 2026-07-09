@@ -1,0 +1,64 @@
+{% extends "base.njk" %}
+{% block content %}
+<main class="py-5">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6">
+        <h1 class="display-6">About Our Design Remix</h1>
+        <p class="lead">We explore Bootstrap examples and remix components into cohesive, modern pages.</p>
+        <p>Focus is on visual hierarchy, spacing, and responsive composition rather than copying entire examples.</p>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="card shadow-sm">
+              <div class="card-body text-center">
+                <h5 class="card-title">Clean UI</h5>
+                <p class="card-text small">Readable, modern typography and spacing</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card shadow-sm">
+              <div class="card-body text-center">
+                <h5 class="card-title">Reusable</h5>
+                <p class="card-text small">Components that can be mixed and matched</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="my-5">
+
+    <h2 class="h4 mb-3">Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">UI Design</h5>
+            <p class="card-text">Layout composition, spacing, and visual systems.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Prototyping</h5>
+            <p class="card-text">Create quick, responsive prototypes using Bootstrap utilities.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Consulting</h5>
+            <p class="card-text">Advice on component selection and accessibility.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

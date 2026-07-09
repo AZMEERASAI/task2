@@ -1,8 +1,8 @@
-# Internship Task 2 — Templating + Gulp Build
+# Internship Task 2 — Templating + Vite Build
 
 This project recreates the Task 1 deliverable using:
 - Templating Engine: **Nunjucks**
-- Bundler / Task Runner: **Gulp**
+- Bundler / Task Runner: **Vite**
 
 ## Project structure
 - `src/templates/` — Nunjucks templates
